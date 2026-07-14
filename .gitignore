@@ -1,0 +1,8 @@
+node_modules/
+**/node_modules/
+frontend_old/
+.env
+**/.env
+.expo/
+**/.expo/
+*.log
